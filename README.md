@@ -20,10 +20,10 @@ markdown
   <a href="https://your-portfolio-link.com">
     <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://linkedin.com/in/your-profile">
+  <a href="www.linkedin.com/in/gracious-khonje-3551aa334">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:graciouskhonje4@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://artstation.com/your-profile">
@@ -40,9 +40,9 @@ I'm **Gracious Khonje**, a developer and creator passionate about **💻 Softwar
 
 - 🔨 **Build:** Full-stack web applications and mobile apps using **Next.js, React, React Native, Flutter, Node.js, and PHP**
 - 🎮 **Create:** Interactive 2D/3D games and custom 3D assets, models, and animations in **Blender**
-- 🌱 **Explore:** [Add what you're currently learning or experimenting with, e.g., Shaders, game physics, or system architecture]
-- 🎯 **Goal:** [Add your current goal, e.g., Shipping cross-platform apps and publishing an indie game]
-- 📫 **Reach me:** [your.email@example.com](mailto:your.email@example.com)
+- 🌱 **Explore:** More tools, digital fields and systems
+- 🎯 **Goal:** Develop digital solutions one step at a time
+- 📫 **Reach me:** mailto:khonjegracious4@gmail.com
 
 ---
 
@@ -100,13 +100,6 @@ I'm **Gracious Khonje**, a developer and creator passionate about **💻 Softwar
 
 ---
 
-## 📁 Featured Projects
-
-- **[Project Name 1]:** [Brief description of a web or mobile app you built and the stack used]
-- **[Project Name 2]:** [Brief description of a game or 3D animation showcase]
-- **[Project Name 3]:** [Brief description of another software project or tool]
-
----
 
 ## 📊 GitHub Stats (live from my account)
 
@@ -122,6 +115,6 @@ I'm **Gracious Khonje**, a developer and creator passionate about **💻 Softwar
 ---
 
 <div align="center">
-  ⭐ Feel free to explore my repositories. Collaboration is welcome!
+   🎯 Debugging code by day, debugging mesh topology by night."
 </div>
 Use code with caution.
