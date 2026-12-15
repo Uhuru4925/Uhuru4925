@@ -101,7 +101,6 @@ I'm **Gracious Khonje**, a developer and creator passionate about **💻 Softwar
 
 ---
 
-
 ## 📊 GitHub Stats (live from my account)
 
 <div align="center">
