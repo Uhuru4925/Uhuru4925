@@ -23,7 +23,7 @@ markdown
   <a href="www.linkedin.com/in/gracious-khonje-3551aa334">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:graciouskhonje4@gmail.com">
+  <a href="graciouskhonje4@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://artstation.com/your-profile">
@@ -42,7 +42,7 @@ I'm **Gracious Khonje**, a developer and creator passionate about **💻 Softwar
 - 🎮 **Create:** Interactive 2D/3D games and custom 3D assets, models, and animations in **Blender**
 - 🌱 **Explore:** More tools, digital fields and systems
 - 🎯 **Goal:** Develop digital solutions one step at a time
-- 📫 **Reach me:** mailto:khonjegracious4@gmail.com
+- 📫 **Reach me:** khonjegracious4@gmail.com
 
 ---
 
