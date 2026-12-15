@@ -1,4 +1,4 @@
-markdown
+
 <div align="center">
 
   <!-- Animated Typing SVG Header -->
@@ -17,11 +17,11 @@ markdown
   <br /><br />
 
   <!-- Action / Social Buttons -->
-  <a href="https://your-portfolio-link.com">
-    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="www.linkedin.com/in/gracious-khonje-3551aa334">
+   <a href="https://linkedin.com">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:khonjegracious4@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="graciouskhonje4@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -115,5 +115,5 @@ I'm **Gracious Khonje**, a developer and creator passionate about **💻 Softwar
 ---
 
 <div align="center">
-   🎯 Debugging code by day, debugging mesh topology by night."
+   🎯 Debugging code by day, debugging mesh topology by night.
 </div>
