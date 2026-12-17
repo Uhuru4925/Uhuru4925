@@ -1,9 +1,7 @@
 <div align="center">
   <!-- Animated Typing SVG Header -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
-  <br />
+ <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Gracious+Khonje+%F0%9F%91%8B;Software+%26+Web+Developer+%F0%9F%92%BB%F0%9F%8C%90;Game+Developer+%26+3D+Animator+%F0%9F%8E%AE%F0%9F%8E%A8" alt="Typing SVG" /> </a> 
+  <br /> 
   <!-- Profile Stats Badges -->
   <img src="https://komarev.com/ghpvc/?username=Uhuru4925&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/Uhuru4925?label=Followers&style=flat&color=0e75b6" alt="Followers" />
