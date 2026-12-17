@@ -27,10 +27,10 @@
 
 ## 👨🏽‍💻 About Me
 
-I'm **Gracious Khonje**, an aspiring developer and creator currently learning and growing in **💻 Software Development**, **🌐 Web Development**, **🎮 Game Development**, and **🎨 Blender & 3D Animation**. I'm working toward building interactive digital experiences from the ground up—practicing clean code, responsive interfaces, and 3D visuals.
+I'm **Gracious Khonje**, an aspiring developer and creator currently learning and growing in **💻 Software Development**, **🌐 Web Development**, **🎮 Game Development**, and **🎨 Blender & 3D Animation**. I'm working toward building interactive digital experiences from the ground up, practicing clean code, responsive interfaces, and 3D visuals.
 
-- 🔨 **Learning to Build:** Full-stack web applications and mobile apps using **Next.js, React, React Native, Flutter, Node.js, and PHP**
-- 🎮 **Practicing:** Interactive 2D/3D games and custom 3D assets, models, and animations in **Blender**
+- 🔨 **Learning to Build:** Full-stack web applications and mobile apps using **Next.js, React, React Native, Flutter, Node.js, python and PHP**
+- 🎮 **Practicing:** Interactive 2D/3D games and custom 3D assets, models, and animations in **Blender** and **Unity**
 - 🌱 **Exploring:** New tools, digital fields, and how different systems work together
 - 🎯 **Goal:** Become a well-rounded developer and 3D creator one project at a time
 - 📫 **Reach me:** khonjegracious4@gmail.com
@@ -77,9 +77,9 @@ I'm **Gracious Khonje**, an aspiring developer and creator currently learning an
 
 | Domain | What I'm practicing & aiming to master |
 | :--- | :--- |
-| 🌐 **Web Development** | Building responsive full-stack websites, dashboards, and REST APIs with Next.js, React, Node.js, and PHP |
+| 🌐 **Web Development** | Building responsive full-stack websites, dashboards, and REST APIs with Next.js, React, pythong, Node.js, and PHP |
 | 📱 **Mobile & Software** | Developing cross-platform mobile apps with Flutter and React Native, and exploring native Android in Kotlin & Java |
-| 🎮 **Game Development** | Learning gameplay mechanics, interactive environments, physics, and game scripting |
+| 🎮 **Game Development** | Learning gameplay mechanics, interactive environments, physics, and game scripting in unity |
 | 🎨 **3D & Animation** | Practicing 3D modeling, texturing, rigging, lighting, and character/product animations in Blender |
 
 ---
