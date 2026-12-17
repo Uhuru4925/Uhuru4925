@@ -92,7 +92,7 @@ I'm **Gracious Khonje**, an aspiring developer and creator currently learning an
   <br />
   <img src="https://streak-stats.demolab.com?user=Uhuru4925&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
   <br />
-  <img src="https://workers.dev" alt="Contribution graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Uhuru4925&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
 </div>
 
 ---
