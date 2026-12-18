@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/github/last-commit/Uhuru4925/Uhuru4925?label=Last%20update&style=flat&color=0e75b6" alt="Last update" />
   <br /><br />
   <!-- Action / Social Buttons -->
-  <a href="https://uhuru4925.github.io/">
+  <a href="https://uhuru4925-github-io.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/gracious-khonje-3551aa334">
