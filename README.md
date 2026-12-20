@@ -77,7 +77,7 @@ I'm **Gracious Khonje**, an aspiring developer and creator currently learning an
 
 | Domain | What I'm practicing & aiming to master |
 | :--- | :--- |
-| 🌐 **Web Development** | Building responsive full-stack websites, dashboards, and REST APIs with Next.js, React, python, Node.js, and PHP |
+| 🌐 **Web Development** | Building responsive full-stack websites, dashboards, and REST APIs with Next.js, React, express.js,Mysql,python, Node.js, and PHP |
 | 📱 **Mobile & Software** | Developing cross-platform mobile apps with Flutter and React Native, and exploring native Android in Kotlin & Java |
 | 🎮 **Game Development** | Learning gameplay mechanics, interactive environments, physics, and game scripting in unity |
 | 🎨 **3D & Animation** | Practicing 3D modeling, texturing, rigging, lighting, and character/product animations in Blender |
