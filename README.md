@@ -29,7 +29,7 @@
 
 I'm **Gracious Khonje**, an aspiring developer and creator currently learning and growing in **💻 Software Development**, **🌐 Web Development**, **🎮 Game Development**, and **🎨 Blender & 3D Animation**. I'm working toward building interactive digital experiences from the ground up, practicing clean code, responsive interfaces, 3D visuals and Games.
 
-- 🔨 **Learning to Build:** Full-stack web applications and mobile apps using **Next.js, React, React Native, Flutter, Kotlin, express.js, Node.js, python, MySQL and PHP**
+- 🔨 **Learning to Build:** Full-stack web applications and mobile apps using **Next.js, React, React Native, Flutter, Kotlin, express.js, Node.js, python, MySQL-postgresql and PHP-laravel**
 - 🎮 **Practicing:** Interactive 2D/3D games and custom 3D assets, models, and animations in **Blender** and **Unity**
 - 🌱 **Exploring:** AI,Cybersecurity,New tools,digital fields and how different systems work together
 - 🎯 **Goal:** Become a well-rounded developer and 3D creator one project at a time
