@@ -31,7 +31,7 @@ I'm **Gracious Khonje**, an aspiring developer and creator currently learning an
 
 - 🔨 **Learning to Build:** Full-stack web applications and mobile apps using **Next.js, React, React Native, Flutter, Kotlin, express.js, Node.js, python, MySQL and PHP**
 - 🎮 **Practicing:** Interactive 2D/3D games and custom 3D assets, models, and animations in **Blender** and **Unity**
-- 🌱 **Exploring:** AI , Cybersecurity , New tools, digital fields, and how different systems work together
+- 🌱 **Exploring:** AI,Cybersecurity,New tools,digital fields and how different systems work together
 - 🎯 **Goal:** Become a well-rounded developer and 3D creator one project at a time
 - 📫 **Reach me:** khonjegracious4@gmail.com
 
