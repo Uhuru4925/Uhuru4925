@@ -84,7 +84,7 @@ I'm **Gracious Khonje**, an aspiring developer and creator currently learning an
 
 ---
 
-## 📊 GitHub Stats (live from my account)
+## 📊 GitHub Stats (Live Info)
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Uhuru4925&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
