@@ -95,24 +95,20 @@ I'm working toward building interactive digital experiences from the ground up, 
 ## 📊 GitHub Stats (Live Info)
 
 <div align="center">
-  <!-- Main Stats (All-time + Private commits + PRs) & Top 8 Languages -->
   <img src="https://vercel.app" height="165" alt="GitHub stats" />
   <img src="https://vercel.app" height="165" alt="Top languages" />
 
   <br />
 
-  <!-- Streak & WakaTime Coding Activity -->
   <img src="https://demolab.com" height="165" alt="GitHub streak" />
   <img src="https://vercel.app" height="165" alt="WakaTime stats" />
 
   <br />
 
-  <!-- GitHub Trophies -->
   <img src="https://vercel.app" alt="GitHub Trophies" />
 
   <br /><br />
 
-  <!-- Contribution Activity Graph -->
   <img src="https://workers.dev" alt="Contribution graph" />
 </div>
 
