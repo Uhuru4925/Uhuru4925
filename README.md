@@ -101,7 +101,7 @@ I'm working toward building interactive digital experiences from the ground up, 
   <br />
 
   <img src="https://streak-stats.demolab.com?user=Uhuru4925&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
-  <img src="https://github-stats-extended.vercel.app/api/wakatime?username=8af766b9-5174-4d48-8c98-5ca557cf9d42&theme=tokyonight&hide_border=true&layout=compact" height="165" alt="WakaTime stats" />
+  <img src="https://github-stats-extended.vercel.app/api/wakatime?username=Uhuru4925&theme=tokyonight&hide_border=true&layout=compact" height="165" alt="WakaTime stats" />
 
   <br />
 
