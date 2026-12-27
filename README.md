@@ -11,6 +11,7 @@
   <img src="https://img.shields.io/github/followers/Uhuru4925?label=Followers&style=flat&color=0e75b6" alt="Followers" />
   <img src="https://img.shields.io/github/stars/Uhuru4925?label=Stars&style=flat&color=0e75b6" alt="Stars" />
   <img src="https://img.shields.io/github/last-commit/Uhuru4925/Uhuru4925?label=Last%20update&style=flat&color=0e75b6" alt="Last update" />
+  <img src="https://github-stats-extended.vercel.app/api/wakatime?username=724d942b-ca75-4619-98f0-85c24708dbd9&theme=tokyonight&hide_border=true&layout=compact" height="165" alt="WakaTime stats" />
 
   <br /><br />
 
@@ -105,7 +106,7 @@ I'm working toward building interactive digital experiences from the ground up, 
 <a href="https://wakatime.com/@724d942b-ca75-4619-98f0-85c24708dbd9">
   <img src="https://wakatime.com/badge/user/724d942b-ca75-4619-98f0-85c24708dbd9.svg" alt="WakaTime total coding time" />
 </a>
-<img src="https://github-stats-extended.vercel.app/api/wakatime?username=724d942b-ca75-4619-98f0-85c24708dbd9&theme=tokyonight&hide_border=true&layout=compact" height="165" alt="WakaTime stats" />
+
   <br />
 
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Uhuru4925&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
