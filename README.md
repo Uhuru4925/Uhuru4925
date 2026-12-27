@@ -101,8 +101,8 @@ I'm working toward building interactive digital experiences from the ground up, 
   <br />
 
   <img src="https://streak-stats.demolab.com?user=Uhuru4925&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
-  
-<a href="https://wakatime.com/@8af766b9-5174-4d48-8c98-5ca557cf9d42">
+<br />
+<a href="https://wakatime.com/8af766b9-5174-4d48-8c98-5ca557cf9d42">
   <img src="https://wakatime.com/badge/user/8af766b9-5174-4d48-8c98-5ca557cf9d42.svg" alt="WakaTime total coding time" />
 </a>
   <br />
