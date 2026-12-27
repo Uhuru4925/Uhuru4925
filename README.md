@@ -101,36 +101,9 @@ I'm working toward building interactive digital experiences from the ground up, 
   <br />
 
   <img src="https://streak-stats.demolab.com?user=Uhuru4925&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
+  <img src="https://github-stats-extended.vercel.app/api/wakatime?username=Uhuru4925&theme=tokyonight&hide_border=true&layout=compact" height="165" alt="WakaTime stats" />
 
   <br />
-
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Uhuru4925&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
-</div>
-
----
-
-<div align="center">
-  🎯 Learning to debug code by day, and mesh topology by night.
-</div>
-
-
-
-## 📊 GitHub Stats (Live Info)
-
-<div align="center">
-  <img src="https://vercel.app" height="165" alt="GitHub stats" />
-  <img src="https://vercel.app" height="165" alt="Top languages" />
-
-  <br />
-
-  <img src="https://streak-stats.demolab.com?user=Uhuru4925&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
-  <img src="https://vercel.app" height="165" alt="WakaTime stats" />
-
-  <br />
-
-  <img src="https://vercel.app" alt="GitHub Trophies" />
-
-  <br /><br />
 
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Uhuru4925&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
 </div>
@@ -140,11 +113,11 @@ I'm working toward building interactive digital experiences from the ground up, 
 ## 📌 Featured Projects
 
 <div align="center">
-  <a href="https://github.com">
-    <img src="https://vercel.app" alt="Quickbuy" />
+  <a href="https://github.com/Uhuru4925/Quickbuy">
+    <img src="https://img.shields.io/badge/Quickbuy-1A1B27?style=for-the-badge&logo=github&logoColor=white" alt="Quickbuy" />
   </a>
-  <a href="https://github.com">
-    <img src="https://vercel.app" alt="Portfolio" />
+  <a href="https://github.com/Uhuru4925/Uhuru4925.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-1A1B27?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
   </a>
 </div>
 
@@ -153,4 +126,3 @@ I'm working toward building interactive digital experiences from the ground up, 
 <div align="center">
   🎯 Learning to debug code by day, and mesh topology by night.
 </div>
-
