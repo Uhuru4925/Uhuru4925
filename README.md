@@ -102,9 +102,10 @@ I'm working toward building interactive digital experiences from the ground up, 
 
   <img src="https://streak-stats.demolab.com?user=Uhuru4925&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
 <br />
-<a href="https://wakatime.com/8af766b9-5174-4d48-8c98-5ca557cf9d42">
-  <img src="https://wakatime.com/badge/user/8af766b9-5174-4d48-8c98-5ca557cf9d42.svg" alt="WakaTime total coding time" />
+<a href="https://wakatime.com/@724d942b-ca75-4619-98f0-85c24708dbd9">
+  <img src="https://wakatime.com/badge/user/724d942b-ca75-4619-98f0-85c24708dbd9.svg" alt="WakaTime total coding time" />
 </a>
+<img src="https://github-stats-extended.vercel.app/api/wakatime?username=724d942b-ca75-4619-98f0-85c24708dbd9&theme=tokyonight&hide_border=true&layout=compact" height="165" alt="WakaTime stats" />
   <br />
 
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Uhuru4925&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
