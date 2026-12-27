@@ -39,7 +39,7 @@ I'm working toward building interactive digital experiences from the ground up, 
 
 - 🔨 **Learning to Build:** Full-stack web applications and mobile apps using **Next.js, React, React Native, Flutter, Kotlin, express.js, Node.js, python, MySQL-postgresql and PHP-laravel**
 - 🎮 **Practicing:** Interactive 2D/3D games and custom 3D assets, models, and animations in **Blender** and **Unity**
-- 🌱 **Exploring:** AI, Cybersecurity, New tools, digital fields and how different systems work together
+- 🌱 **Exploring:** AI,Cybersecurity,New tools,digital fields and how different systems work together
 - 🎯 **Goal:** Become a well-rounded developer and 3D creator one project at a time
 - 📫 **Reach me:** khonjegracious4@gmail.com
 
@@ -85,34 +85,30 @@ I'm working toward building interactive digital experiences from the ground up, 
 
 | Domain | What I'm practicing & aiming to master |
 | :--- | :--- |
-| 🌐 **Web Development** | Building responsive full-stack websites, dashboards, and REST APIs with Next.js, React, express.js, Mysql, python, Node.js, and PHP |
+| 🌐 **Web Development** | Building responsive full-stack websites, dashboards, and REST APIs with Next.js, React, express.js,Mysql,python, Node.js, and PHP |
 | 📱 **Mobile & Software** | Developing cross-platform mobile apps with Flutter and React Native, and exploring native Android in Kotlin & Java |
-| 🎮 **Game Development** | Learning gameplay mechanics, interactive environments, physics, and game scripting in Unity |
+| 🎮 **Game Development** | Learning gameplay mechanics, interactive environments, physics, and game scripting in unity |
 | 🎨 **3D & Animation** | Practicing 3D modeling, texturing, rigging, lighting, and character/product animations in Blender |
 
 ---
 
-## 📊 GitHub Stats & Coding Activity
+## 📊 GitHub Stats (Live Info)
 
 <div align="center">
-  <!-- Main Stats & Top 8 Languages -->
   <img src="https://vercel.app" height="165" alt="GitHub stats" />
   <img src="https://vercel.app" height="165" alt="Top languages" />
 
   <br />
 
-  <!-- Streak & WakaTime Coding Activity -->
   <img src="https://demolab.com" height="165" alt="GitHub streak" />
-  <img src="https://vercel.app" height="165" alt="WakaTime Stats" />
+  <img src="https://vercel.app" height="165" alt="WakaTime stats" />
 
   <br />
 
-  <!-- GitHub Trophies -->
   <img src="https://vercel.app" alt="GitHub Trophies" />
 
   <br /><br />
 
-  <!-- Contribution Activity Graph -->
   <img src="https://workers.dev" alt="Contribution graph" />
 </div>
 
