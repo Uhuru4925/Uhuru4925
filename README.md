@@ -101,24 +101,11 @@ I'm working toward building interactive digital experiences from the ground up, 
   <br />
 
   <img src="https://streak-stats.demolab.com?user=Uhuru4925&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
-  <img src="https://github-stats-extended.vercel.app/api/wakatime?username=Uhuru4925&theme=tokyonight&hide_border=true&layout=compact" height="165" alt="WakaTime stats" />
+  <img src="https://github-stats-extended.vercel.app/api/wakatime?username=8af766b9-5174-4d48-8c98-5ca557cf9d42&theme=tokyonight&hide_border=true&layout=compact" height="165" alt="WakaTime stats" />
 
   <br />
 
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Uhuru4925&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
-</div>
-
----
-
-## 📌 Featured Projects
-
-<div align="center">
-  <a href="https://github.com/Uhuru4925/Quickbuy">
-    <img src="https://img.shields.io/badge/Quickbuy-1A1B27?style=for-the-badge&logo=github&logoColor=white" alt="Quickbuy" />
-  </a>
-  <a href="https://github.com/Uhuru4925/Uhuru4925.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-1A1B27?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
-  </a>
 </div>
 
 ---
