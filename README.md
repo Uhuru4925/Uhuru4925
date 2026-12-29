@@ -66,7 +66,7 @@ I'm working toward building interactive digital experiences from the ground up, 
 
 **Backend & Databases**
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,fastapi,mysql,postgres,firebase" alt="Backend" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,fastapi,mysql,postgres,firebase,xampp" alt="Backend" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/REST_APIs-0284C7?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs" />
