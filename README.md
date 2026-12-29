@@ -57,7 +57,7 @@ I'm working toward building interactive digital experiences from the ground up, 
 
 **Frontend & Mobile**
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,tailwind" alt="Frontend and Mobile" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,tailwind,bootstrap" alt="Frontend and Mobile" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
@@ -66,7 +66,7 @@ I'm working toward building interactive digital experiences from the ground up, 
 
 **Backend & Databases**
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mysql,postgres,firebase" alt="Backend" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,fastapi,mysql,postgres,firebase" alt="Backend" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/REST_APIs-0284C7?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs" />
@@ -75,7 +75,7 @@ I'm working toward building interactive digital experiences from the ground up, 
 
 **3D Animation, Game Dev & Tools**
 <p>
-  <img src="https://skillicons.dev/icons?i=blender,unity,godot,git,github,linux,vscode" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=blender,unity,godot,git,github,linux,vscode,studio,postman,docker" alt="Tools" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/3D_Modeling_%26_Animation-F5792A?style=flat-square&logo=blender&logoColor=white" alt="Blender 3D" />
