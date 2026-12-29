@@ -42,7 +42,7 @@ I'm working toward building interactive digital experiences from the ground up, 
 
 - 🔨 **Learning to Build:** Full-stack web applications and mobile apps using **Next.js, React, React Native, Dart, Flutter, Kotlin, express.js, Node.js, python, MySQL-postgresql and PHP-laravel**
 - 🎮 **Practicing:** Interactive 2D/3D games and custom 3D assets, models, and animations in **Blender** and **Unity**
-- 🌱 **Exploring:** AI,Cybersecurity,New tools,digital fields and how different systems work together
+- 🌱 **Exploring:** AI,Cybersecurity,New tools,linux,digital fields and how different systems work together
 - 🎯 **Goal:** Become a well-rounded developer and 3D creator one project at a time
 - 📫 **Reach me:** khonjegracious4@gmail.com
 
