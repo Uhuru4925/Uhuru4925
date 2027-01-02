@@ -52,12 +52,12 @@ I'm working toward building interactive digital experiences from the ground up, 
 
 **Languages**
 <p>
-  <img src="https://skillicons.dev/icons?i=py,js,kotlin,dart,java,c,php" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=py,numpy,pandas,js,ts,kotlin,dart,java,c,php" alt="Languages" />
 </p>
 
 **Frontend & Mobile**
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,tailwind,bootstrap,html,css,figma" alt="Frontend and Mobile" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,tailwind,bootstrap,sass,html,css,figma" alt="Frontend and Mobile" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
