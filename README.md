@@ -75,7 +75,7 @@ I'm working toward building interactive digital experiences from the ground up, 
 
 **3D Animation, Game Dev & Tools**
 <p>
-  <img src="https://skillicons.dev/icons?i=blender,unity,godot,git,github,linux,vscode,androidstudio,docker,packettracer" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=blender,unity,godot,git,github,linux,vscode,androidstudio,docker,cisco" alt="Tools" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/3D_Modeling_%26_Animation-F5792A?style=flat-square&logo=blender&logoColor=white" alt="Blender 3D" />
