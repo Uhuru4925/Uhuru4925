@@ -52,7 +52,7 @@ I'm working toward building interactive digital experiences from the ground up, 
 
 **Languages**
 <p>
-  <img src="https://skillicons.dev/icons?i=py,numpy,pandas,js,ts,kotlin,dart,java,c,php" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=py,np,pd,js,ts,kotlin,dart,java,c,php" alt="Languages" />
 </p>
 
 **Frontend & Mobile**
